@@ -14,6 +14,8 @@ O tipo **const** é uma constante, ou seja é só criada uma vez, pode ser somen
 
 2. E agora, como atribuo o valor de 10 a variável myVar?
 
-`myVar = 10;` _// podemos colocar qualquer valor a variável myVar, pode ser uma String, number, array, etc (ver sessão tipo de dados)_
+`myVar = 10;` _// podemos colocar qualquer valor a variável myVar, pode ser uma String, number, array, etc [(ver sessão tipo de dados)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Values,_variables,_and_literals)_
 
+3. Como crio uma variável chamada soma, que some os valores 15 e 8?
 
+`const soma = 15 + 8;` _// aqui declaramos a variável soma como const, pois ela já inicia com um valor, no caso uma operação aritmética, que não irá ser alterada_
