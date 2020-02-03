@@ -1,7 +1,7 @@
 Também podemos verificar se uma variável possui o mesmo, tipo ou valor, usando os operadores de igualdade: 
 
 
-**== verifica se o valor das variáveis é igual**
+## == verifica se o valor das variáveis é igual
 
 const myVarA = 1;
 
@@ -13,7 +13,7 @@ const myVarB = 2;
 ***
 
 
-**!= verifica se o valor das variáveis é diferente**
+## != verifica se o valor das variáveis é diferente
 
 `myVarA != myVarB` _// resultado vai ser true, pois os valores de myVarA e myVarB são 1 e 2_
 
