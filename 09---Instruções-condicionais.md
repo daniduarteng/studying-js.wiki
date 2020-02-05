@@ -12,7 +12,7 @@ Instruções condicionais são usadas quando queremos tomar decisões com base e
 >      y = 3;
 > }
 
-_* as condições dentro do parênteses após o if, sempre retorna um valor booleano (true ou false)
+_as condições dentro do parênteses após o if, sempre retorna um valor booleano (true ou false)_
 
 * else acontece somente a validação do if for falsa
 
