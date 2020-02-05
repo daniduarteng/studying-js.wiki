@@ -1,4 +1,4 @@
-O JavaScript, possui algumas regras do que pode ou não usar nele, que é chamado de estrutura léxica, abaixo alguns itens:
+O JavaScript, possui algumas regras do que pode ou não usado, que é chamado de estrutura léxica, abaixo alguns itens:
 
 * O JS é case sensitive, ou seja, `JavaScript` é diferente de `javaScript`, pois a alternância de letras maiúsculas e minúsculas as faz serem diferentes
 
