@@ -18,7 +18,7 @@ O JavaScript, possui algumas regras do que pode ou não usado, que é chamado de
 
 number, float, string, boolean, true, null, undefined
 
-* Palavras reservadas, ou seja, você não pode colocar o nomear suas variáveis ou funções com essas palavras, pois elas tem uma função especifica no JS
+* Palavras reservadas, ou seja, você não pode colocar nomear suas variáveis ou funções com essas palavras, pois elas tem uma função especifica no JS
 
 **Exemplo**:
 
