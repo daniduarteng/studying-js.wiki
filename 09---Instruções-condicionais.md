@@ -24,4 +24,6 @@ _* as condições dentro do parênteses após o if, sempre retorna um valor bool
 >   return 'É diferente';
 > }
 
+o retorno dessa condicional será: 'É diferente', pois a condição do if resultou em um valor falso
+
 
