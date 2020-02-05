@@ -1,4 +1,4 @@
-O JavaScript, possui algumas regras do que pode ou não usado, que é chamado de estrutura léxica, abaixo alguns itens:
+O JavaScript, possui algumas regras do que pode ou não ser usado, que é chamado de estrutura léxica, abaixo alguns itens:
 
 * O JS é case sensitive, ou seja, `JavaScript` é diferente de `javaScript`, pois a alternância de letras maiúsculas e minúsculas as faz serem diferentes
 
@@ -18,10 +18,10 @@ O JavaScript, possui algumas regras do que pode ou não usado, que é chamado de
 
 number, float, string, boolean, true, null, undefined
 
-* Palavras reservadas, ou seja, você não pode colocar nomear suas variáveis ou funções com essas palavras, pois elas tem uma função especifica no JS
+* Palavras reservadas, ou seja, você não pode colocar/nomear suas variáveis ou funções com essas palavras, pois elas tem uma função especifica no JS
 
 **Exemplo**:
 
-break, class, if, [para ver mais veja a sessão de palavras-chaves reservadas](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Lexical_grammar)
+break, class, if, para ver mais veja a sessão de [palavras-chaves reservadas da MDN web docs](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Lexical_grammar)
 
 
