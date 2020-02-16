@@ -26,4 +26,20 @@ _as condições dentro do parênteses após o if, sempre retorna um valor boolea
 
 o retorno dessa condicional será: 'É diferente', pois a condição do if resultou em um valor falso
 
+* else if é usado quando queremos testar mais de 3 condições
 
+**Exemplo**:
+
+> if (x === y) {
+
+>  return 'É igual';
+
+> else if(x > y) {
+
+>  return 'X é maior de Y';
+
+> else {
+
+>  return 'X não é igual e nem maior que Y';
+
+> }
