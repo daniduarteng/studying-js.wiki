@@ -14,6 +14,6 @@ Existem as declarações que possuem o tipo primitivo:
 
 E também existe declarações do tipo objeto:
 
-* objeto: guarda um conjunto de propriedades (que podem ser tanto de tipo primitivo ou objeto) e métodos que representam o mundo real -> ` const pessoa = { nome: 'Dani', idade: 25, falar: function falar() { return 'Oi' ;}; `
+* objeto: guarda um conjunto de propriedades (que podem ser tanto de tipo primitivo ou objeto) e métodos que representam o mundo real -> ` const pessoa = { nome: 'Dani', idade: 25, falar: function falar() { return 'Oi' }}; `
 * array: é um objeto global usado na construção de listas -> `const frutas = ['morango', 'laranja', 'banana'];`
 
